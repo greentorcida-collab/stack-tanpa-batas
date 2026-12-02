@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.example.unlimited.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "ItemMixin",
+    "InventoryMixin",
+    "ItemStackMixin",
+    "PacketByteBufMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
