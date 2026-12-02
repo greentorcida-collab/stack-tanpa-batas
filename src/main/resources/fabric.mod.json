@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "unlimitedstacks",
+  "version": "${version}",
+  "name": "Unlimited Stacks",
+  "description": "Stack item tanpa batas 64.",
+  "authors": ["Kamu"],
+  "license": "CC0-1.0",
+  "environment": "*",
+  "mixins": ["unlimitedstacks.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "minecraft": "1.18.2",
+    "java": ">=17"
+  }
+}
